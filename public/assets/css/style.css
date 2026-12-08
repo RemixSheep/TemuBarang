@@ -1,0 +1,397 @@
+/* =====================================
+   1. RESET DAN KONFIGURASI DASAR
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+
+/* =====================================
+   2. HEADER
+===================================== */
+
+.topbar {
+    min-height: 65px;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 25px;
+    border-bottom: 1px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+.brand a {
+    font-size: 23px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+.topbar-info {
+    color: #475569;
+    font-weight: 600;
+}
+
+.mobile-menu-btn {
+    display: none;
+}
+
+
+/* =====================================
+   3. LAYOUT UTAMA
+===================================== */
+
+.app-layout {
+    display: flex;
+    min-height: calc(100vh - 65px);
+}
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 30px;
+}
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.page-heading h2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1e293b;
+    margin: 0;
+}
+
+.content-area {
+    width: 100%;
+}
+
+
+/* =====================================
+   4. SIDEBAR ADMINISTRATOR
+===================================== */
+
+.sidebar {
+    width: 240px;
+    min-width: 240px;
+    background: #ffffff;
+    border-right: 1px solid #e2e8f0;
+    padding: 25px 15px;
+}
+
+.sidebar-body {
+    display: block;
+}
+
+.sidebar-mobile-header {
+    display: none;
+}
+
+.sidebar-title {
+    color: #94a3b8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 0 12px;
+    margin-bottom: 18px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.sidebar-nav .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 15px;
+    border-radius: 7px;
+    color: #475569;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.sidebar-nav .nav-link:hover,
+.sidebar-nav .nav-link.active {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.sidebar-nav .nav-link i {
+    font-size: 17px;
+}
+
+.sidebar-nav .logout-link {
+    color: #dc2626;
+}
+
+.sidebar-nav .logout-link:hover {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+
+/* =====================================
+   5. FOOTER
+===================================== */
+
+.footer {
+    margin-top: 35px;
+    padding: 20px 0;
+    border-top: 1px solid #e2e8f0;
+    color: #94a3b8;
+    font-size: 12px;
+    text-align: center;
+}
+
+.footer p {
+    margin: 0;
+}
+
+
+/* =====================================
+   6. CARD KUSTOM
+   Gunakan tb-card agar tidak konflik
+   dengan Bootstrap .card
+===================================== */
+
+.tb-card {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 20px;
+}
+
+.tb-card-title {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+/* =====================================
+   7. TOMBOL KUSTOM
+   Gunakan tombol Bootstrap .btn
+   untuk halaman baru
+===================================== */
+
+.tb-btn {
+    display: inline-block;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.tb-btn-primary {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.tb-btn-primary:hover {
+    background: #1d4ed8;
+    color: #ffffff;
+}
+
+.tb-btn-danger {
+    background: #dc2626;
+    color: #ffffff;
+}
+
+.tb-btn-danger:hover {
+    background: #b91c1c;
+    color: #ffffff;
+}
+
+.tb-btn-success {
+    background: #16a34a;
+    color: #ffffff;
+}
+
+.tb-btn-success:hover {
+    background: #15803d;
+    color: #ffffff;
+}
+
+
+/* =====================================
+   8. FORM KUSTOM
+===================================== */
+
+.tb-form-group {
+    margin-bottom: 18px;
+}
+
+.tb-form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #334155;
+}
+
+
+/* =====================================
+   9. TABEL KUSTOM
+===================================== */
+
+.tb-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tb-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+}
+
+.tb-table th,
+.tb-table td {
+    padding: 13px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.tb-table th {
+    background: #f8fafc;
+    color: #475569;
+    font-size: 13px;
+}
+
+.tb-table td {
+    color: #334155;
+}
+
+
+/* =====================================
+   10. BADGE STATUS
+===================================== */
+
+.badge-hilang {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.badge-ditemukan {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.badge-dikembalikan {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+
+/* =====================================
+   11. RESPONSIVE TABLET
+===================================== */
+
+@media (max-width: 991.98px) {
+
+    .mobile-menu-btn {
+        display: inline-block;
+    }
+
+    .sidebar {
+        width: 280px;
+        min-width: 280px;
+        max-width: 85vw;
+        height: 100vh;
+        padding: 0;
+        border-right: none;
+    }
+
+    .sidebar-mobile-header {
+        display: flex;
+        padding: 18px;
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+    .sidebar-body {
+        padding: 25px 15px;
+    }
+
+    .main-content {
+        padding: 25px 20px;
+    }
+
+}
+
+
+/* =====================================
+   12. RESPONSIVE SMARTPHONE
+===================================== */
+
+@media (max-width: 576px) {
+
+    .topbar {
+        min-height: 58px;
+        padding: 8px 12px;
+    }
+
+    .brand a {
+        font-size: 19px;
+    }
+
+    .topbar-info {
+        font-size: 11px;
+    }
+
+    .main-content {
+        padding: 18px 12px;
+    }
+
+    .page-heading {
+        margin-bottom: 18px;
+    }
+
+    .page-heading h2 {
+        font-size: 19px;
+    }
+
+    .tb-card {
+        padding: 15px;
+    }
+
+    .tb-table th,
+    .tb-table td {
+        padding: 9px;
+        font-size: 12px;
+    }
+
+    .footer {
+        font-size: 11px;
+    }
+
+}
