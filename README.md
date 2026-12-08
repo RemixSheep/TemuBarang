@@ -1,61 +1,97 @@
-# CodeIgniter 4 Framework
+# TemuBarang
 
-## What is CodeIgniter?
+**TemuBarang** adalah aplikasi web informasi barang hilang dan barang temuan. Aplikasi ini dikembangkan untuk membantu pengelolaan informasi barang sehingga data barang dapat dicatat dan dikelola melalui satu sistem.
 
-CodeIgniter is a PHP full-stack web framework that is light, fast, flexible and secure.
-More information can be found at the [official site](https://codeigniter.com).
+## Teknologi yang Digunakan
 
-This repository holds the distributable version of the framework.
-It has been built from the
-[development repository](https://github.com/codeigniter4/CodeIgniter4).
+- PHP
+- CodeIgniter 4
+- MySQL
+- HTML
+- CSS
+- Bootstrap 5
+- XAMPP
 
-More information about the plans for version 4 can be found in [CodeIgniter 4](https://forum.codeigniter.com/forumdisplay.php?fid=28) on the forums.
+## Fitur Aplikasi
 
-You can read the [user guide](https://codeigniter.com/user_guide/)
-corresponding to the latest version of the framework.
+- Autentikasi administrator.
+- Pengelolaan data barang.
+- Pencatatan informasi barang.
+- Tampilan antarmuka berbasis web.
 
-## Important Change with index.php
+## Persyaratan Sistem
 
-`index.php` is no longer in the root of the project! It has been moved inside the *public* folder,
-for better security and separation of components.
+Pastikan perangkat telah memiliki:
 
-This means that you should configure your web server to "point" to your project's *public* folder, and
-not to the project root. A better practice would be to configure a virtual host to point there. A poor practice would be to point your web server to the project root and expect to enter *public/...*, as the rest of your logic and the
-framework are exposed.
+- PHP sesuai persyaratan CodeIgniter 4.
+- Composer.
+- MySQL atau MariaDB.
+- Web server Apache.
+- Browser.
 
-**Please** read the user guide for a better explanation of how CI4 works!
+## Cara Instalasi
 
-## Repository Management
+1. Clone repository:
 
-We use GitHub issues, in our main repository, to track **BUGS** and to track approved **DEVELOPMENT** work packages.
-We use our [forum](http://forum.codeigniter.com) to provide SUPPORT and to discuss
-FEATURE REQUESTS.
+   ```bash
+   git clone https://github.com/RemixSheep/TemuBarang.git
+   ```
 
-This repository is a "distribution" one, built by our release preparation script.
-Problems with it can be raised on our forum, or as issues in the main repository.
+2. Masuk ke direktori proyek:
 
-## Contributing
+   ```bash
+   cd TemuBarang
+   ```
 
-We welcome contributions from the community.
+3. Instal dependensi:
 
-Please read the [*Contributing to CodeIgniter*](https://github.com/codeigniter4/CodeIgniter4/blob/develop/CONTRIBUTING.md) section in the development repository.
+   ```bash
+   composer install
+   ```
 
-## Server Requirements
+4. Salin file konfigurasi `env` menjadi `.env`, kemudian sesuaikan konfigurasi database.
 
-PHP version 8.2 or higher is required, with the following extensions installed:
+5. Buat database dengan nama:
 
-- [intl](http://php.net/manual/en/intl.requirements.php)
-- [mbstring](http://php.net/manual/en/mbstring.installation.php)
+   ```text
+   temubarang
+   ```
 
-> [!WARNING]
-> - The end of life date for PHP 7.4 was November 28, 2022.
-> - The end of life date for PHP 8.0 was November 26, 2023.
-> - The end of life date for PHP 8.1 was December 31, 2025.
-> - If you are still using below PHP 8.2, you should upgrade immediately.
-> - The end of life date for PHP 8.2 will be December 31, 2026.
+6. Import file database SQL yang tersedia di repository melalui phpMyAdmin.
 
-Additionally, make sure that the following extensions are enabled in your PHP:
+7. Jalankan aplikasi:
 
-- json (enabled by default - don't turn it off)
-- [mysqlnd](http://php.net/manual/en/mysqlnd.install.php) if you plan to use MySQL
-- [libcurl](http://php.net/manual/en/curl.requirements.php) if you plan to use the HTTP\CURLRequest library
+   ```bash
+   php spark serve
+   ```
+
+8. Buka aplikasi melalui browser:
+
+   ```text
+   http://localhost:8080
+   ```
+
+## Konfigurasi Database
+
+Sesuaikan konfigurasi database pada file `.env`:
+
+```ini
+database.default.hostname = localhost
+database.default.database = temubarang
+database.default.username = root
+database.default.password =
+database.default.DBDriver = MySQLi
+database.default.port = 3306
+```
+
+Sesuaikan username, password, dan port apabila konfigurasi MySQL pada perangkat berbeda.
+
+## Pengembang
+
+**RemixSheep**
+
+Repository: https://github.com/RemixSheep/TemuBarang
+
+---
+
+Proyek ini dikembangkan sebagai bagian dari tugas Ujian Akhir Semester (UAS).
